@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1f3a2e">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<title>Receipt claims</title>
+<style>
+  :root{--bg:#f4f5f2;--card:#fff;--ink:#1c2420;--mute:#66706a;--acc:#1f3a2e;--warn:#9a5b00;--bad:#a12a2a;--line:#dde1dc}
+  *{box-sizing:border-box} body{margin:0;font:16px/1.4 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+  header{background:var(--acc);color:#fff;padding:12px 16px;display:flex;gap:12px;align-items:center}
+  header h1{font-size:18px;margin:0;flex:1} header button{background:none;border:1px solid #fff8;color:#fff}
+  main{max-width:640px;margin:0 auto;padding:12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0}
+  label{display:block;font-size:13px;color:var(--mute);margin-top:8px}
+  input,select{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+  button{padding:10px 14px;border-radius:8px;border:0;background:var(--acc);color:#fff;font:inherit;cursor:pointer}
+  button.sec{background:#e8ece7;color:var(--ink)} button.del{background:#f3dede;color:var(--bad)}
+  .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px} .row>*{flex:1}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .mute{color:var(--mute);font-size:14px} .warn{color:var(--warn);font-size:14px;margin:4px 0}
+  .big{font-size:22px;font-weight:600} .line{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
+  .line:last-child{border:0} a.t{display:block;color:inherit;text-decoration:none}
+  .item{border-top:1px solid var(--line);padding:8px 0} .irow{display:flex;gap:8px;align-items:center;margin-top:6px}
+  .irow input[type=number]{width:84px} .irow input[title=quantity]{width:56px} .irow{flex-wrap:wrap;align-items:flex-end} .col{display:flex;flex-direction:column;gap:3px;margin:0;font-size:12px;color:var(--mute,#666)} .col input[type=checkbox]{width:28px;height:28px;margin:0} .irow input[type=number]{width:84px} .chk{display:flex;align-items:center;gap:4px;margin:0;font-size:14px;color:var(--ink)}
+  .chk input{width:auto} .chk input[type=number]{width:60px}
+  img.thumb{max-width:100%;max-height:200px;object-fit:contain;background:#222;border-radius:8px;margin-top:8px}
+</style>
+</head>
+<body>
+<header><h1>Receipt claims</h1><button id="home" hidden>All trips</button></header>
+<main id="app"></main>
+<script src="countries.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
